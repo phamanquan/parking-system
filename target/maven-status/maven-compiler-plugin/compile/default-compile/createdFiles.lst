@@ -1,0 +1,11 @@
+com\smartparking\system\repository\GiaoDichRepository.class
+com\smartparking\system\SmartParkingSystemApplication.class
+com\smartparking\system\service\ParkingService.class
+com\smartparking\system\model\NguoiDung.class
+com\smartparking\system\repository\XeRepository.class
+com\smartparking\system\config\SecurityConfig.class
+com\smartparking\system\model\GiaoDich.class
+com\smartparking\system\repository\NguoiDungRepository.class
+com\smartparking\system\model\Xe.class
+com\smartparking\system\service\AnprService.class
+com\smartparking\system\controller\ParkingController.class
